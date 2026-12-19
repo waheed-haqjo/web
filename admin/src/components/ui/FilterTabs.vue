@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const props = defineProps<{
+defineProps<{
   items: { label: string; value: string }[];
   modelValue: string;
 }>();

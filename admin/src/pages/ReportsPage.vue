@@ -21,7 +21,7 @@ const RANGES = [
   { label: "۳ ماه اخیر", value: "3m" },
 ];
 
-const slice = <T,>(arr: T[], n: number) =>
+const slice = <T,>(arr: T[], _n?: number) =>
   dateRange.value === "ytd" ? arr : dateRange.value === "6m" ? arr.slice(-6) : arr.slice(-3);
 
 const apptData = computed(() => slice(appointmentTrend, 6));

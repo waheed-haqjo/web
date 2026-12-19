@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from "vue";
-import { Plus, Pencil, Phone, Mail, ShieldCheck } from "lucide-vue-next";
+import { Plus, Phone, Mail, ShieldCheck } from "lucide-vue-next";
 import { staff } from "@/data/mock";
 import { useToastStore } from "@/stores/toast";
 import AppModal from "@/components/ui/AppModal.vue";

@@ -3,7 +3,7 @@ import { CheckCircle2, XCircle, Info } from "lucide-vue-next";
 
 export type ToastType = "success" | "error" | "info";
 
-const props = defineProps<{
+defineProps<{
   message: string;
   type: ToastType;
 }>();

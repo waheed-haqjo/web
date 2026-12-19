@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { CheckCircle2, XCircle, Clock, Ban } from "lucide-vue-next";
+import { CheckCircle2, Clock, Ban } from "lucide-vue-next";
 import type { AppointmentStatus } from "@/types";
 
 const props = defineProps<{ status: AppointmentStatus }>();

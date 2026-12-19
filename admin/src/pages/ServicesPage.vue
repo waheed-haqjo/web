@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, computed } from "vue";
-import { Plus, Pencil, Clock, Tag, CheckCircle2, XCircle, Trash2 } from "lucide-vue-next";
+import { Plus, Clock, Tag, CheckCircle2, XCircle, Trash2 } from "lucide-vue-next";
 import { treatments } from "@/data/mock";
 import { useToastStore } from "@/stores/toast";
 import FilterTabs from "@/components/ui/FilterTabs.vue";
