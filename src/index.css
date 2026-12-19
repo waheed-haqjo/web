@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ivory text-charcoal font-sans antialiased;
+    font-family: "Vazirmatn", system-ui, sans-serif;
+  }
+  ::selection {
+    @apply bg-burgundy-700 text-white;
+  }
+}
+
+@layer utilities {
+  .gold-text {
+    background: linear-gradient(120deg, #b89b68 0%, #e9d9c2 50%, #b89b68 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .glass-panel {
+    background: rgba(250, 248, 245, 0.72);
+    backdrop-filter: blur(18px);
+  }
+}
